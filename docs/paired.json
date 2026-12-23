@@ -1,0 +1,602 @@
+[
+  {
+    "accuracy": 0.7810077519379846,
+    "macro_f1": 0.5522986118549209,
+    "balanced_accuracy": 0.5914893617021277,
+    "per_class": {
+      "Benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9574468085106383,
+        "f1-score": 0.9782608695652174,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9560439560439561,
+        "recall": 1.0,
+        "f1-score": 0.9775280898876404,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.6746268656716418,
+        "recall": 1.0,
+        "f1-score": 0.8057040998217468,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        66,
+        0
+      ],
+      [
+        0,
+        90,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        226,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "gatv2",
+      "power_fallback": true,
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 42,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 5,
+    "validation_macro_f1": 0.9111153552330024,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ],
+    "power_fallback": {
+      "reference_rows": 225,
+      "validation": {
+        "eligible": {
+          "Benign": 3,
+          "DoS": 0,
+          "Reconnaissance": 0,
+          "Backdoor": 0,
+          "Cryptojacking": 14
+        },
+        "benign_recovered": 1,
+        "attack_predictions_changed": 0,
+        "false_alarms": 5,
+        "missed_attacks": 0
+      },
+      "test": {
+        "eligible": {
+          "Benign": 66,
+          "DoS": 0,
+          "Reconnaissance": 0,
+          "Backdoor": 75,
+          "Cryptojacking": 43
+        },
+        "benign_recovered": 47,
+        "attack_predictions_changed": 0,
+        "false_alarms": 19,
+        "missed_attacks": 0
+      },
+      "metrics": {
+        "accuracy": 0.872093023255814,
+        "macro_f1": 0.7334049596878237,
+        "balanced_accuracy": 0.7339136041263701,
+        "per_class": {
+          "Benign": {
+            "precision": 1.0,
+            "recall": 0.7121212121212122,
+            "f1-score": 0.831858407079646,
+            "support": 66.0
+          },
+          "DoS": {
+            "precision": 1.0,
+            "recall": 0.9574468085106383,
+            "f1-score": 0.9782608695652174,
+            "support": 94.0
+          },
+          "Reconnaissance": {
+            "precision": 0.9560439560439561,
+            "recall": 1.0,
+            "f1-score": 0.9775280898876404,
+            "support": 87.0
+          },
+          "Backdoor": {
+            "precision": 0.7847222222222222,
+            "recall": 1.0,
+            "f1-score": 0.8793774319066148,
+            "support": 226.0
+          },
+          "Cryptojacking": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 43.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            47,
+            0,
+            0,
+            19,
+            0
+          ],
+          [
+            0,
+            90,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            87,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            226,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            43,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "accuracy": 0.7790697674418605,
+    "macro_f1": 0.5511432763632685,
+    "balanced_accuracy": 0.589190511127415,
+    "per_class": {
+      "Benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9574468085106383,
+        "f1-score": 0.9782608695652174,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9555555555555556,
+        "recall": 0.9885057471264368,
+        "f1-score": 0.9717514124293786,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.6746268656716418,
+        "recall": 1.0,
+        "f1-score": 0.8057040998217468,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        66,
+        0
+      ],
+      [
+        0,
+        90,
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        86,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        226,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "gatv2",
+      "power_fallback": true,
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 43,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 1,
+    "validation_macro_f1": 0.9111153552330024,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ],
+    "power_fallback": {
+      "reference_rows": 225,
+      "validation": {
+        "eligible": {
+          "Benign": 3,
+          "DoS": 0,
+          "Reconnaissance": 0,
+          "Backdoor": 0,
+          "Cryptojacking": 14
+        },
+        "benign_recovered": 1,
+        "attack_predictions_changed": 0,
+        "false_alarms": 5,
+        "missed_attacks": 0
+      },
+      "test": {
+        "eligible": {
+          "Benign": 66,
+          "DoS": 0,
+          "Reconnaissance": 0,
+          "Backdoor": 75,
+          "Cryptojacking": 43
+        },
+        "benign_recovered": 47,
+        "attack_predictions_changed": 0,
+        "false_alarms": 19,
+        "missed_attacks": 1
+      },
+      "metrics": {
+        "accuracy": 0.8701550387596899,
+        "macro_f1": 0.7307902234819965,
+        "balanced_accuracy": 0.7316147535516574,
+        "per_class": {
+          "Benign": {
+            "precision": 0.9791666666666666,
+            "recall": 0.7121212121212122,
+            "f1-score": 0.8245614035087719,
+            "support": 66.0
+          },
+          "DoS": {
+            "precision": 1.0,
+            "recall": 0.9574468085106383,
+            "f1-score": 0.9782608695652174,
+            "support": 94.0
+          },
+          "Reconnaissance": {
+            "precision": 0.9555555555555556,
+            "recall": 0.9885057471264368,
+            "f1-score": 0.9717514124293786,
+            "support": 87.0
+          },
+          "Backdoor": {
+            "precision": 0.7847222222222222,
+            "recall": 1.0,
+            "f1-score": 0.8793774319066148,
+            "support": 226.0
+          },
+          "Cryptojacking": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 43.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            47,
+            0,
+            0,
+            19,
+            0
+          ],
+          [
+            0,
+            90,
+            4,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            86,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            226,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            43,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "accuracy": 0.7848837209302325,
+    "macro_f1": 0.5567175550572135,
+    "balanced_accuracy": 0.5957446808510638,
+    "per_class": {
+      "Benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9787234042553191,
+        "f1-score": 0.989247311827957,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9775280898876404,
+        "recall": 1.0,
+        "f1-score": 0.9886363636363636,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.6746268656716418,
+        "recall": 1.0,
+        "f1-score": 0.8057040998217468,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        66,
+        0
+      ],
+      [
+        0,
+        92,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        226,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "gatv2",
+      "power_fallback": true,
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 44,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 6,
+    "validation_macro_f1": 0.9111153552330024,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ],
+    "power_fallback": {
+      "reference_rows": 225,
+      "validation": {
+        "eligible": {
+          "Benign": 3,
+          "DoS": 0,
+          "Reconnaissance": 0,
+          "Backdoor": 0,
+          "Cryptojacking": 14
+        },
+        "benign_recovered": 1,
+        "attack_predictions_changed": 0,
+        "false_alarms": 5,
+        "missed_attacks": 0
+      },
+      "test": {
+        "eligible": {
+          "Benign": 66,
+          "DoS": 0,
+          "Reconnaissance": 0,
+          "Backdoor": 75,
+          "Cryptojacking": 43
+        },
+        "benign_recovered": 47,
+        "attack_predictions_changed": 0,
+        "false_alarms": 19,
+        "missed_attacks": 0
+      },
+      "metrics": {
+        "accuracy": 0.875968992248062,
+        "macro_f1": 0.7378239028901163,
+        "balanced_accuracy": 0.7381689232753063,
+        "per_class": {
+          "Benign": {
+            "precision": 1.0,
+            "recall": 0.7121212121212122,
+            "f1-score": 0.831858407079646,
+            "support": 66.0
+          },
+          "DoS": {
+            "precision": 1.0,
+            "recall": 0.9787234042553191,
+            "f1-score": 0.989247311827957,
+            "support": 94.0
+          },
+          "Reconnaissance": {
+            "precision": 0.9775280898876404,
+            "recall": 1.0,
+            "f1-score": 0.9886363636363636,
+            "support": 87.0
+          },
+          "Backdoor": {
+            "precision": 0.7847222222222222,
+            "recall": 1.0,
+            "f1-score": 0.8793774319066148,
+            "support": 226.0
+          },
+          "Cryptojacking": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 43.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            47,
+            0,
+            0,
+            19,
+            0
+          ],
+          [
+            0,
+            92,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            87,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            226,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            43,
+            0
+          ]
+        ]
+      }
+    }
+  }
+]

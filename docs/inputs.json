@@ -1,0 +1,167 @@
+[
+  {
+    "file": "data/Host/EVSE-B-HPC-Kernel-Events-Combined.csv",
+    "bytes": 22310735,
+    "sha256": "0025e946bb0c7959752df00df3b516012faabddbde0644577d5fb732963de553"
+  },
+  {
+    "file": "data/Network/EVSE-B-charging-aggressive-scan.csv",
+    "bytes": 14339375,
+    "sha256": "23004e1c9096523aeac7ce74c99a0f8d299be578680d007a4c4661bf68d2cb48"
+  },
+  {
+    "file": "data/Network/EVSE-B-charging-icmp-flood.csv",
+    "bytes": 13212,
+    "sha256": "3054f8a08fce036e58844b9c25177a7667865a3b840d3154ce51635c93d749fc"
+  },
+  {
+    "file": "data/Network/EVSE-B-charging-os-fingerprinting.csv",
+    "bytes": 25631618,
+    "sha256": "4248350c3622daea1f4e2bae19d7bdbda63d385cb33e0bca654fc1534aff4983"
+  },
+  {
+    "file": "data/Network/EVSE-B-charging-port-scan.csv",
+    "bytes": 66963838,
+    "sha256": "fd2f281c2ebfb4ef2cc494402359b16abf9e571ca32c82ebad7dabb72d354def"
+  },
+  {
+    "file": "data/Network/EVSE-B-charging-push-ack-flood.csv",
+    "bytes": 32721505,
+    "sha256": "1ce2f1b20927e8a5bd05066727ca3c92dc467151d53b12ca603b7bb3b5ea94db"
+  },
+  {
+    "file": "data/Network/EVSE-B-charging-service-detection-scan.csv",
+    "bytes": 62326329,
+    "sha256": "1cdc488007a5f6e3e3cd4e97d7fe3b14115d1478188e817ce04b946b7a6930fb"
+  },
+  {
+    "file": "data/Network/EVSE-B-charging-syn-flood.csv",
+    "bytes": 31861435,
+    "sha256": "0a90f0b0742dff27f1a8791725ff8a368b815aa9a53f2d9c01667a620f973b55"
+  },
+  {
+    "file": "data/Network/EVSE-B-charging-synonymous-ip-flood.csv",
+    "bytes": 28519754,
+    "sha256": "c3b435dc10ee1d67591b4bddbae1ceb1388af9b7259d7fd8cef65199a5908c07"
+  },
+  {
+    "file": "data/Network/EVSE-B-charging-syn-stealth.csv",
+    "bytes": 80840837,
+    "sha256": "bdd6f9a6b0df6b9a2ee2aed2d311ac53ef37385961f59c449a929cf8beaab42c"
+  },
+  {
+    "file": "data/Network/EVSE-B-charging-tcp-flood.csv",
+    "bytes": 28172969,
+    "sha256": "23d265759f50cae069602e921a8c6ad6755e8bd52b35f9e5f136e3ca0af8d28c"
+  },
+  {
+    "file": "data/Network/EVSE-B-charging-udp-flood.csv",
+    "bytes": 3498306,
+    "sha256": "5917945640b42e9bb64b5cc7273328285a4e727851480ae22e6b87ff201bd352"
+  },
+  {
+    "file": "data/Network/EVSE-B-charging-vulnerability-scan.csv",
+    "bytes": 41659756,
+    "sha256": "e97f14c825a5a3f097bf7a1f74ad52eed822c293e628ba3e1c6d0c3aaa38fb26"
+  },
+  {
+    "file": "data/Network/EVSE-B-idle-aggressive-scan.csv",
+    "bytes": 13620727,
+    "sha256": "c53e3f5cd3d6e1bbe790cc07e0c741223359b29782ed6bc71967b0d05834372b"
+  },
+  {
+    "file": "data/Network/EVSE-B-idle-icmp-flood.csv",
+    "bytes": 13212,
+    "sha256": "3054f8a08fce036e58844b9c25177a7667865a3b840d3154ce51635c93d749fc"
+  },
+  {
+    "file": "data/Network/EVSE-B-idle-icmp-fragmentation.csv",
+    "bytes": 7493,
+    "sha256": "1403b2203b6cecb9586f6bacdebb05c358a6cc99578c300cd057283ec0270a4c"
+  },
+  {
+    "file": "data/Network/EVSE-B-idle-os-fingerprinting.csv",
+    "bytes": 17249192,
+    "sha256": "727975a7ae651617f2fef5b331a613c80dde233c68a5bd0851efda7833f30c7e"
+  },
+  {
+    "file": "data/Network/EVSE-B-idle-port-scan.csv",
+    "bytes": 29468136,
+    "sha256": "3b7edb11c10138f97b2ace0b085c6c5660bc6a58f14b3c65820d549340dd432f"
+  },
+  {
+    "file": "data/Network/EVSE-B-idle-push-ack-flood.csv",
+    "bytes": 32424375,
+    "sha256": "9d5bfbdafded4d529c72f818c9f4162b8b1484845610af6f0c9b866c91ba3f35"
+  },
+  {
+    "file": "data/Network/EVSE-B-idle-service-detection.csv",
+    "bytes": 12552914,
+    "sha256": "4fba5263ff0128767298f3e02546032dbb70d8ad4ecd14c586ba6737a1d44771"
+  },
+  {
+    "file": "data/Network/EVSE-B-idle-syn-flood.csv",
+    "bytes": 31354404,
+    "sha256": "a07d87802e26c61ad6c4386f23e516055c3e934fc9324553c4dfce543d9af2dc"
+  },
+  {
+    "file": "data/Network/EVSE-B-idle-synonymous-ip-flood.csv",
+    "bytes": 28266236,
+    "sha256": "41b7b0a0b26c6f4f413cefd4fd4b88f6311efc0d4cff30eaf5eddeb00e952cd1"
+  },
+  {
+    "file": "data/Network/EVSE-B-idle-syn-stealth-scan.csv",
+    "bytes": 27701832,
+    "sha256": "5164ecce7e5a63ff3a9244643a5aab8f08f696f90ad54a503b3917299e4a1e2b"
+  },
+  {
+    "file": "data/Network/EVSE-B-idle-tcp-flood.csv",
+    "bytes": 28278673,
+    "sha256": "ff89867363d432ba6975f768f769656e0d8ac3a8d40b84e701f6e01256ed50de"
+  },
+  {
+    "file": "data/Network/EVSE-B-idle-udp-flood.csv",
+    "bytes": 3308648,
+    "sha256": "a2b8268b0d96d981f7a641ec794c753d46cf0756ad425325674531d70c90041d"
+  },
+  {
+    "file": "data/Network/EVSE-B-idle-vulnerability-scan.csv",
+    "bytes": 19429170,
+    "sha256": "c934c0ed1fc36bbb5345ce6b80edec0c5beda013e5b5c0a94e2b458b1acce9ac"
+  },
+  {
+    "file": "data/Network/EVSE-B-MaliciousEV-aggressive-scan.csv",
+    "bytes": 6105303,
+    "sha256": "75ccec9143c19903edd90c009592294df6d0dadf0b77203955b37be7f69831cb"
+  },
+  {
+    "file": "data/Network/EVSE-B-MaliciousEV-os-fingerprinting.csv",
+    "bytes": 6786268,
+    "sha256": "7baf73859bba256827ae6dd9523285f30bcefd004122a524fa41e735d4e5334d"
+  },
+  {
+    "file": "data/Network/EVSE-B-MaliciousEV-port-scan.csv",
+    "bytes": 58620302,
+    "sha256": "42673907617ee67482ab26260aa4bdfca80e6f7a4b545e491e23339e962f302b"
+  },
+  {
+    "file": "data/Network/EVSE-B-MaliciousEV-service-detection.csv",
+    "bytes": 32358839,
+    "sha256": "f639aab1411364b4f9bedbd7cf879853684bbd7778eba7e9ca969217f71c9a7b"
+  },
+  {
+    "file": "data/Network/EVSE-B-MaliciousEV-syn-stealth-scan.csv",
+    "bytes": 84629944,
+    "sha256": "c4c40d02ef03c4c2740cb8e28c63a3eac8fa75e6033416a37678e791e9a25a3f"
+  },
+  {
+    "file": "data/Network/EVSE-B-MaliciousEV-vulnerability-scan.csv",
+    "bytes": 21147730,
+    "sha256": "a16cb1cb1df6d9ca79b1f816df6cb9e6d503a68fe1067681d8eaf7332bbc194b"
+  },
+  {
+    "file": "data/Power/EVSE-B-PowerCombined.csv",
+    "bytes": 8329403,
+    "sha256": "0636810c0eac2ee6cea90e75a0f0692dd85b9941f192425fd00fb99b8be7b956"
+  }
+]

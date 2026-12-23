@@ -1,0 +1,2306 @@
+[
+  {
+    "accuracy": 0.7810077519379846,
+    "macro_f1": 0.5522986118549209,
+    "balanced_accuracy": 0.5914893617021277,
+    "per_class": {
+      "Benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9574468085106383,
+        "f1-score": 0.9782608695652174,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9560439560439561,
+        "recall": 1.0,
+        "f1-score": 0.9775280898876404,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.6746268656716418,
+        "recall": 1.0,
+        "f1-score": 0.8057040998217468,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        66,
+        0
+      ],
+      [
+        0,
+        90,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        226,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "gatv2",
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 42,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 5,
+    "validation_macro_f1": 0.9111153552330024,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.7829457364341085,
+    "macro_f1": 0.5556248494483789,
+    "balanced_accuracy": 0.5936170212765958,
+    "per_class": {
+      "Benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9680851063829787,
+        "f1-score": 0.9837837837837838,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9775280898876404,
+        "recall": 1.0,
+        "f1-score": 0.9886363636363636,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.6746268656716418,
+        "recall": 1.0,
+        "f1-score": 0.8057040998217468,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        66,
+        0
+      ],
+      [
+        1,
+        91,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        226,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "gat",
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 42,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 6,
+    "validation_macro_f1": 0.9161940210327307,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.7655038759689923,
+    "macro_f1": 0.6657392128971076,
+    "balanced_accuracy": 0.7272453398606665,
+    "per_class": {
+      "Benign": {
+        "precision": 0.46153846153846156,
+        "recall": 1.0,
+        "f1-score": 0.631578947368421,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9680851063829787,
+        "f1-score": 0.9837837837837838,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9886363636363636,
+        "recall": 1.0,
+        "f1-score": 0.9942857142857143,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.7783505154639175,
+        "recall": 0.668141592920354,
+        "f1-score": 0.719047619047619,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        66,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        91,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        75,
+        0,
+        0,
+        151,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "lstm",
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 42,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 3,
+    "validation_macro_f1": 0.9248589718380634,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.6841085271317829,
+    "macro_f1": 0.43505959067447747,
+    "balanced_accuracy": 0.4847640009782343,
+    "per_class": {
+      "Benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 0.9545454545454546,
+        "recall": 0.44680851063829785,
+        "f1-score": 0.6086956521739131,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.625,
+        "recall": 0.9770114942528736,
+        "f1-score": 0.7623318385650224,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.6726190476190477,
+        "recall": 1.0,
+        "f1-score": 0.8042704626334519,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        66,
+        0
+      ],
+      [
+        0,
+        42,
+        51,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        85,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        226,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "edge-gru",
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 42,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 9,
+    "validation_macro_f1": 0.5067193675889328,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.978401727861771,
+    "macro_f1": 0.9742261720747655,
+    "balanced_accuracy": 0.98072246580568,
+    "per_class": {
+      "Benign": {
+        "precision": 0.9019607843137255,
+        "recall": 1.0,
+        "f1-score": 0.9484536082474226,
+        "support": 46.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9361702127659575,
+        "f1-score": 0.967032967032967,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9444444444444444,
+        "recall": 0.9770114942528736,
+        "f1-score": 0.96045197740113,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 1.0,
+        "recall": 0.9904306220095693,
+        "f1-score": 0.9951923076923077,
+        "support": 209.0
+      },
+      "Cryptojacking": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 27.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        46,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        88,
+        5,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        85,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        207,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        27
+      ]
+    ],
+    "run": {
+      "model": "gatv2",
+      "coverage": "common",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 42,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 1,
+    "validation_macro_f1": 1.0,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.9935205183585313,
+    "macro_f1": 0.9923334918496209,
+    "balanced_accuracy": 0.9936170212765958,
+    "per_class": {
+      "Benign": {
+        "precision": 0.9787234042553191,
+        "recall": 1.0,
+        "f1-score": 0.989247311827957,
+        "support": 46.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9680851063829787,
+        "f1-score": 0.9837837837837838,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9775280898876404,
+        "recall": 1.0,
+        "f1-score": 0.9886363636363636,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 209.0
+      },
+      "Cryptojacking": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 27.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        46,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        91,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        209,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        27
+      ]
+    ],
+    "run": {
+      "model": "gat",
+      "coverage": "common",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 42,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 3,
+    "validation_macro_f1": 1.0,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.9913606911447084,
+    "macro_f1": 0.9886849597417001,
+    "balanced_accuracy": 0.9892691951896392,
+    "per_class": {
+      "Benign": {
+        "precision": 0.9574468085106383,
+        "recall": 0.9782608695652174,
+        "f1-score": 0.967741935483871,
+        "support": 46.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9680851063829787,
+        "f1-score": 0.9837837837837838,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9886363636363636,
+        "recall": 1.0,
+        "f1-score": 0.9942857142857143,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.9952380952380953,
+        "recall": 1.0,
+        "f1-score": 0.9976133651551312,
+        "support": 209.0
+      },
+      "Cryptojacking": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 27.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        45,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        91,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        209,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        27
+      ]
+    ],
+    "run": {
+      "model": "lstm",
+      "coverage": "common",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 42,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 2,
+    "validation_macro_f1": 1.0,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.7235421166306696,
+    "macro_f1": 0.4421333598908612,
+    "balanced_accuracy": 0.48246515040352167,
+    "per_class": {
+      "Benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 46.0
+      },
+      "DoS": {
+        "precision": 0.9333333333333333,
+        "recall": 0.44680851063829785,
+        "f1-score": 0.60431654676259,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.6222222222222222,
+        "recall": 0.9655172413793104,
+        "f1-score": 0.7567567567567568,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.7385159010600707,
+        "recall": 1.0,
+        "f1-score": 0.8495934959349594,
+        "support": 209.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 27.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        46,
+        0
+      ],
+      [
+        0,
+        42,
+        51,
+        1,
+        0
+      ],
+      [
+        0,
+        3,
+        84,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        209,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        27,
+        0
+      ]
+    ],
+    "run": {
+      "model": "edge-gru",
+      "coverage": "common",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 42,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 10,
+    "validation_macro_f1": 0.5157385786104778,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.7790697674418605,
+    "macro_f1": 0.5511432763632685,
+    "balanced_accuracy": 0.589190511127415,
+    "per_class": {
+      "Benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9574468085106383,
+        "f1-score": 0.9782608695652174,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9555555555555556,
+        "recall": 0.9885057471264368,
+        "f1-score": 0.9717514124293786,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.6746268656716418,
+        "recall": 1.0,
+        "f1-score": 0.8057040998217468,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        66,
+        0
+      ],
+      [
+        0,
+        90,
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        86,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        226,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "gatv2",
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 43,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 1,
+    "validation_macro_f1": 0.9111153552330024,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.7810077519379846,
+    "macro_f1": 0.5534031633689183,
+    "balanced_accuracy": 0.5914893617021277,
+    "per_class": {
+      "Benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9574468085106383,
+        "f1-score": 0.9782608695652174,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9666666666666667,
+        "recall": 1.0,
+        "f1-score": 0.9830508474576272,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.6746268656716418,
+        "recall": 1.0,
+        "f1-score": 0.8057040998217468,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        66,
+        0
+      ],
+      [
+        1,
+        90,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        226,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "gat",
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 43,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 7,
+    "validation_macro_f1": 0.9111153552330024,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.8546511627906976,
+    "macro_f1": 0.7096246214301715,
+    "balanced_accuracy": 0.7066408768536429,
+    "per_class": {
+      "Benign": {
+        "precision": 0.95,
+        "recall": 0.5757575757575758,
+        "f1-score": 0.7169811320754716,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9574468085106383,
+        "f1-score": 0.9782608695652174,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9775280898876404,
+        "recall": 1.0,
+        "f1-score": 0.9886363636363636,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.7609427609427609,
+        "recall": 1.0,
+        "f1-score": 0.864244741873805,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        38,
+        0,
+        0,
+        28,
+        0
+      ],
+      [
+        2,
+        90,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        226,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "lstm",
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 43,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 8,
+    "validation_macro_f1": 0.9263244677037781,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.6841085271317829,
+    "macro_f1": 0.43505959067447747,
+    "balanced_accuracy": 0.4847640009782343,
+    "per_class": {
+      "Benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 0.9545454545454546,
+        "recall": 0.44680851063829785,
+        "f1-score": 0.6086956521739131,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.625,
+        "recall": 0.9770114942528736,
+        "f1-score": 0.7623318385650224,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.6726190476190477,
+        "recall": 1.0,
+        "f1-score": 0.8042704626334519,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        66,
+        0
+      ],
+      [
+        0,
+        42,
+        51,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        85,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        226,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "edge-gru",
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 43,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 7,
+    "validation_macro_f1": 0.5023845237657903,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.9956803455723542,
+    "macro_f1": 0.9934190994557148,
+    "balanced_accuracy": 0.9954022988505746,
+    "per_class": {
+      "Benign": {
+        "precision": 0.9583333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9787234042553191,
+        "support": 46.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 1.0,
+        "recall": 0.9770114942528736,
+        "f1-score": 0.9883720930232558,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 209.0
+      },
+      "Cryptojacking": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 27.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        46,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        94,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        85,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        209,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        27
+      ]
+    ],
+    "run": {
+      "model": "gatv2",
+      "coverage": "common",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 43,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 2,
+    "validation_macro_f1": 1.0,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.9848812095032398,
+    "macro_f1": 0.9827638091679886,
+    "balanced_accuracy": 0.9874478265295734,
+    "per_class": {
+      "Benign": {
+        "precision": 0.9387755102040817,
+        "recall": 1.0,
+        "f1-score": 0.968421052631579,
+        "support": 46.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9468085106382979,
+        "f1-score": 0.9726775956284153,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9560439560439561,
+        "recall": 1.0,
+        "f1-score": 0.9775280898876404,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 1.0,
+        "recall": 0.9904306220095693,
+        "f1-score": 0.9951923076923077,
+        "support": 209.0
+      },
+      "Cryptojacking": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 27.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        46,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        89,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        207,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        27
+      ]
+    ],
+    "run": {
+      "model": "gat",
+      "coverage": "common",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 43,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 2,
+    "validation_macro_f1": 1.0,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.9913606911447084,
+    "macro_f1": 0.9891241274913799,
+    "balanced_accuracy": 0.9914893617021278,
+    "per_class": {
+      "Benign": {
+        "precision": 0.9583333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9787234042553191,
+        "support": 46.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9574468085106383,
+        "f1-score": 0.9782608695652174,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9775280898876404,
+        "recall": 1.0,
+        "f1-score": 0.9886363636363636,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 209.0
+      },
+      "Cryptojacking": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 27.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        46,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        90,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        209,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        27
+      ]
+    ],
+    "run": {
+      "model": "lstm",
+      "coverage": "common",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 43,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 4,
+    "validation_macro_f1": 1.0,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.7257019438444925,
+    "macro_f1": 0.444124197334779,
+    "balanced_accuracy": 0.4847640009782343,
+    "per_class": {
+      "Benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 46.0
+      },
+      "DoS": {
+        "precision": 0.9545454545454546,
+        "recall": 0.44680851063829785,
+        "f1-score": 0.6086956521739131,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.625,
+        "recall": 0.9770114942528736,
+        "f1-score": 0.7623318385650224,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.7385159010600707,
+        "recall": 1.0,
+        "f1-score": 0.8495934959349594,
+        "support": 209.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 27.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        46,
+        0
+      ],
+      [
+        0,
+        42,
+        51,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        85,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        209,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        27,
+        0
+      ]
+    ],
+    "run": {
+      "model": "edge-gru",
+      "coverage": "common",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 43,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 12,
+    "validation_macro_f1": 0.5089759138023326,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.7848837209302325,
+    "macro_f1": 0.5567175550572135,
+    "balanced_accuracy": 0.5957446808510638,
+    "per_class": {
+      "Benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9787234042553191,
+        "f1-score": 0.989247311827957,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9775280898876404,
+        "recall": 1.0,
+        "f1-score": 0.9886363636363636,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.6746268656716418,
+        "recall": 1.0,
+        "f1-score": 0.8057040998217468,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        66,
+        0
+      ],
+      [
+        0,
+        92,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        226,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "gatv2",
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 44,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 6,
+    "validation_macro_f1": 0.9111153552330024,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.8914728682170543,
+    "macro_f1": 0.7569926574890304,
+    "balanced_accuracy": 0.7835247599322163,
+    "per_class": {
+      "Benign": {
+        "precision": 0.88,
+        "recall": 1.0,
+        "f1-score": 0.9361702127659575,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9574468085106383,
+        "f1-score": 0.9782608695652174,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9560439560439561,
+        "recall": 1.0,
+        "f1-score": 0.9775280898876404,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.8346153846153846,
+        "recall": 0.9601769911504425,
+        "f1-score": 0.8930041152263375,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        66,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        90,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        9,
+        0,
+        0,
+        217,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "gat",
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 44,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 13,
+    "validation_macro_f1": 0.9284953354744271,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.7655038759689923,
+    "macro_f1": 0.6657392128971076,
+    "balanced_accuracy": 0.7272453398606665,
+    "per_class": {
+      "Benign": {
+        "precision": 0.46153846153846156,
+        "recall": 1.0,
+        "f1-score": 0.631578947368421,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9680851063829787,
+        "f1-score": 0.9837837837837838,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9886363636363636,
+        "recall": 1.0,
+        "f1-score": 0.9942857142857143,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.7783505154639175,
+        "recall": 0.668141592920354,
+        "f1-score": 0.719047619047619,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        66,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        91,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        75,
+        0,
+        0,
+        151,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "lstm",
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 44,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 5,
+    "validation_macro_f1": 0.9360844168079895,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.687984496124031,
+    "macro_f1": 0.4390501709580629,
+    "balanced_accuracy": 0.48936170212765956,
+    "per_class": {
+      "Benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 66.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.44680851063829785,
+        "f1-score": 0.6176470588235294,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.6304347826086957,
+        "recall": 1.0,
+        "f1-score": 0.7733333333333333,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.6726190476190477,
+        "recall": 1.0,
+        "f1-score": 0.8042704626334519,
+        "support": 226.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        66,
+        0
+      ],
+      [
+        0,
+        42,
+        51,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        226,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        43,
+        0
+      ]
+    ],
+    "run": {
+      "model": "edge-gru",
+      "coverage": "observed",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 44,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 15,
+    "validation_macro_f1": 0.5055359356362701,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.9676025917926566,
+    "macro_f1": 0.9611490234555667,
+    "balanced_accuracy": 0.9607398428445352,
+    "per_class": {
+      "Benign": {
+        "precision": 0.9148936170212766,
+        "recall": 0.9347826086956522,
+        "f1-score": 0.9247311827956989,
+        "support": 46.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9148936170212766,
+        "f1-score": 0.9555555555555556,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9120879120879121,
+        "recall": 0.9540229885057471,
+        "f1-score": 0.9325842696629213,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.9858490566037735,
+        "recall": 1.0,
+        "f1-score": 0.9928741092636579,
+        "support": 209.0
+      },
+      "Cryptojacking": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 27.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        43,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        86,
+        8,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        83,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        209,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        27
+      ]
+    ],
+    "run": {
+      "model": "gatv2",
+      "coverage": "common",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 44,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 1,
+    "validation_macro_f1": 1.0,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.9935205183585313,
+    "macro_f1": 0.9923334918496209,
+    "balanced_accuracy": 0.9936170212765958,
+    "per_class": {
+      "Benign": {
+        "precision": 0.9787234042553191,
+        "recall": 1.0,
+        "f1-score": 0.989247311827957,
+        "support": 46.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9680851063829787,
+        "f1-score": 0.9837837837837838,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9775280898876404,
+        "recall": 1.0,
+        "f1-score": 0.9886363636363636,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 209.0
+      },
+      "Cryptojacking": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 27.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        46,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        91,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        209,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        27
+      ]
+    ],
+    "run": {
+      "model": "gat",
+      "coverage": "common",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 44,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 3,
+    "validation_macro_f1": 1.0,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.9892008639308856,
+    "macro_f1": 0.9868903694682724,
+    "balanced_accuracy": 0.9893617021276595,
+    "per_class": {
+      "Benign": {
+        "precision": 0.9583333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9787234042553191,
+        "support": 46.0
+      },
+      "DoS": {
+        "precision": 1.0,
+        "recall": 0.9468085106382979,
+        "f1-score": 0.9726775956284153,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.9666666666666667,
+        "recall": 1.0,
+        "f1-score": 0.9830508474576272,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 209.0
+      },
+      "Cryptojacking": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 27.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        46,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        89,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        209,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        27
+      ]
+    ],
+    "run": {
+      "model": "lstm",
+      "coverage": "common",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 44,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 4,
+    "validation_macro_f1": 1.0,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  },
+  {
+    "accuracy": 0.7192224622030238,
+    "macro_f1": 0.437785892365839,
+    "balanced_accuracy": 0.47803864025434095,
+    "per_class": {
+      "Benign": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 46.0
+      },
+      "DoS": {
+        "precision": 0.9111111111111111,
+        "recall": 0.43617021276595747,
+        "f1-score": 0.5899280575539568,
+        "support": 94.0
+      },
+      "Reconnaissance": {
+        "precision": 0.6194029850746269,
+        "recall": 0.9540229885057471,
+        "f1-score": 0.751131221719457,
+        "support": 87.0
+      },
+      "Backdoor": {
+        "precision": 0.7359154929577465,
+        "recall": 1.0,
+        "f1-score": 0.847870182555781,
+        "support": 209.0
+      },
+      "Cryptojacking": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 27.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        46,
+        0
+      ],
+      [
+        0,
+        41,
+        51,
+        2,
+        0
+      ],
+      [
+        0,
+        4,
+        83,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        209,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        27,
+        0
+      ]
+    ],
+    "run": {
+      "model": "edge-gru",
+      "coverage": "common",
+      "device": "cpu",
+      "epochs": 50,
+      "patience": 7,
+      "hidden": 96,
+      "seed": 44,
+      "threads": 2,
+      "batch_size": 32
+    },
+    "steps": 12,
+    "stride": 2,
+    "best_epoch": 2,
+    "validation_macro_f1": 0.5093883715076768,
+    "class_order": [
+      "Benign",
+      "DoS",
+      "Reconnaissance",
+      "Backdoor",
+      "Cryptojacking"
+    ]
+  }
+]
