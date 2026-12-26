@@ -90,6 +90,6 @@ python -m ruff format --check .
 
 ## Project history
 
-The original UT Dallas STEM Bridge project was a collaboration between Adrian Lee, William Leung, Irene Liu, Ethan Liu and Ryan Ma, advised by Jie Zhang with graduate assistants Nanhong Liu and Hannan Chen. This repository is a follow-up analysis of that work. OpenAI Codex assisted with the code revision, experiment design, fallback implementation, reruns, verification and writing. See the [engineering notes](docs/method.md#revision-history) for details.
+The original UT Dallas STEM Bridge project was a collaboration between Adrian Lee, William Leung, Irene Liu, Ethan Liu and Ryan Ma, advised by Jie Zhang with graduate assistants Nanhong Liu and Hannan Chen. This repository is a follow-up analysis of that work. See the [engineering notes](docs/method.md#revision-history) for details.
 
-This is an offline experiment on one testbed. The dataset, derived training examples and trained weights are excluded.
+The evaluation uses offline recordings from one testbed. The dataset, derived training examples and trained weights are excluded.

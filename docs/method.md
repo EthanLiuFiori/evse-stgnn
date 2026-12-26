@@ -60,7 +60,7 @@ The earlier project combined a CSV parser with a large research notebook. It imp
 | Multiple notebook definitions and report-only defaults made fresh runs hard to follow. | Separate training, inference and reporting. No report step edits existing predictions or retunes a threshold. |
 | The notebook processed one graph at a time. | Batch disconnected snapshots, relabel client nodes per step and check that an unrelated example cannot alter an empty step's prediction. |
 
-OpenAI Codex assisted with this release, including the parser corrections, model extraction and batching, experimental design, reruns, tests, demo and documentation. Earlier development also used coding assistance. Historical one-off migrations, reporting patches and the post-hoc calibration workflow remain outside the release.
+Historical one-off migrations, reporting patches and the post-hoc calibration workflow remain outside the release.
 
 ## References
 
