@@ -4,22 +4,45 @@ Can a model tell a change in charging-station behavior from a change in the way 
 
 This project uses network flows, host counters and power measurements from [CICEVSE2024](https://www.unb.ca/cic/datasets/evse-dataset-2024.html). It builds a graph for each time step and uses a recurrent model to classify sequences as benign, denial of service, reconnaissance, backdoor or cryptojacking.
 
-The graph model called all 66 benign test sequences a backdoor. In training, 12 benign observations covered a minute and included host readings. In testing, they covered **11 minutes and 5 seconds** and only the power log was still recording.
+## Results
 
-## What changed when only power was available?
+The original checkpoint missed every benign test sequence. The follow-up asked whether power measurements could distinguish normal charging once the host log stopped. Preprocessing and the train/test partition changed between studies, so each comparison below uses its own test set.
 
-An optional second classifier compares power readings to training examples. It can return benign only when there are no host observations or communication edges and all five nearest neighbors vote benign. The original GNN prediction is kept alongside the final decision.
+### Original study · 496 test sequences
 
-| Full recordings, same 516 test sequences | Benign correct | Accuracy | Macro F1 |
+![Original checkpoint replay showing three models and a five-class confusion matrix. All 66 benign sequences were classified as reconnaissance or cryptojacking.](docs/figures/original-checkpoint.png)
+
+**Figure 1. Original checkpoint replay.** Rows are true classes; columns are predictions. With the highest-scoring class as its decision, the graph model flagged 28 benign sequences as reconnaissance and 38 as cryptojacking. The flat LSTM had the highest accuracy and macro F1 of the three models shown.
+
+| Decision rule for the same graph checkpoint | Accuracy | Macro F1 | Benign correct |
 | --- | ---: | ---: | ---: |
-| GATv2 + GRU | 0/66 | 78.17% | 0.5534 |
-| GATv2 + GRU with power fallback | 47/66 | 87.27% | 0.7340 |
+| Highest-scoring class | 79.84% | 0.6255 | 0/66 |
+| Benign score at least 0.052 | 92.94% | 0.8914 | 66/66 |
 
-These are means over three seeds on one split. The fallback recovered all 38 idle sequences and 9 of 28 charging sequences. **None of the 450 attack predictions changed in any run.** Both systems still mislabeled all 43 cryptojacking sequences as backdoor. The test failures informed the design, so this comparison is exploratory. New recordings are needed to measure the risk of suppressing a real alert.
+The second rule explains the higher accuracy in the original poster. Its threshold was selected after inspecting the test predictions. It recovered all 66 benign cases but also labeled 14 attacks benign. [Historical evaluation notes](docs/results.md#historical-audit)
 
-The flat LSTM baseline scored 0.6804 macro F1. The [coverage experiment](docs/results.md#shared-duration) also shows why trimming the logs can make every model look different.
+### Follow-up study · 516 test sequences
 
-[Results and limitations](docs/results.md) · [How the pipeline works](docs/method.md) · [Notebook](notebooks/evse_stgnn_pipeline.ipynb)
+On the revised full recordings, twelve benign observations spanned one minute during training and over eleven minutes during testing. By then, only the power log was still recording. The follow-up kept the graph model's weights fixed and added a second decision rule: when host readings and network edges are absent, usable power readings can override the prediction only if all five nearest training examples vote benign.
+
+| Decision rule | Accuracy | Macro F1 | Benign correct | False alarms |
+| --- | ---: | ---: | ---: | ---: |
+| GATv2 + GRU | 78.17% | 0.5534 | 0/66 | 66 |
+| Same model with power fallback | 87.27% | 0.7340 | 47/66 | 19 |
+
+Accuracy and macro F1 are means over seeds 42, 43 and 44 on one split. In **each** run, the fallback recovered all 38 idle sequences and 9 of 28 charging sequences. All 450 attack predictions stayed the same, including the errors. [Paired run results](docs/paired.json)
+
+![Two seed-42 confusion matrices. The fallback shifts 47 benign sequences from backdoor to benign. The four attack rows are identical.](docs/figures/paired-confusion.png)
+
+**Figure 2. Where the decisions changed.** Each cell counts test sequences for seed 42. Read across the top row to see the reduction in false alarms. The bottom row shows a remaining failure: both rules classified all 43 cryptojacking sequences as backdoor. The test errors informed the fallback design; independent recordings would be needed to measure its effect on new sessions.
+
+### How recording coverage affects the benchmark
+
+![Test macro F1 for four models using full recordings and recordings trimmed to the duration shared by the host and power logs.](docs/coverage.png)
+
+**Figure 3. Sensitivity to recording duration.** The flat LSTM scored 0.6804 macro F1 on full recordings. Trimming telemetry-only recordings to the shorter log changed the test population from 516 to 463 sequences and raised the graph model's mean macro F1 from 0.5534 to 0.9763. This tests the effect of a different coverage rule; the paired fallback comparison in Figure 2 uses full recordings throughout. [Coverage results](docs/results.md#shared-duration) · [24 benchmark runs](docs/benchmark.json)
+
+[Methods](docs/method.md) · [Full results and limitations](docs/results.md) · [Analysis notebook](notebooks/evse_stgnn_pipeline.ipynb)
 
 ## Run the demo
 
