@@ -84,6 +84,12 @@ python -m evse_stgnn.predict runs/sensor/42/best.pt data/Graphs/benign_charging_
 python -m evse_stgnn.predict runs/sensor/42/hybrid.pt data/Graphs/benign_charging_5s.pt --start 322
 ```
 
+To replay three recorded sequences in a desktop window, use the saved paired run and its matching graph exports. The window loads the checkpoint once. Click **Run replay** or press **Enter** to compute the three predictions again. Each result is checked against the saved predictions. The totals cover the entire saved test split.
+
+```bash
+python -m evse_stgnn.replay --run runs/sensor/42 --graphs data/Graphs
+```
+
 The two predictions use the same trained weights. For one run, use `python -m evse_stgnn.train --output runs/first --power-fallback`. Omit the flag for the GNN alone.
 
 To run all four base models with both coverage rules and three seeds:
